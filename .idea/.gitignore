@@ -1,8 +1,20 @@
+<<<<<<< HEAD
+﻿# Default ignored files
+=======
 # Default ignored files
+>>>>>>> ed8823bfa8bc1009fe1c24231190cb308691c710
 /shelf/
 /workspace.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+<<<<<<< HEAD
+# Rider ignored files
+/modules.xml
+/contentModel.xml
+/projectSettingsUpdater.xml
+/.idea.sd1-p2-quiz_app-scripten.iml
+=======
+>>>>>>> ed8823bfa8bc1009fe1c24231190cb308691c710
 # Ignored default folder with query files
 /queries/
 # Datasource local storage ignored files
